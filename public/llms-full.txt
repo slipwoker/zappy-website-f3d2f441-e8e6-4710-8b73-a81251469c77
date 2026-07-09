@@ -2,13 +2,13 @@
 
 A creative designer specializing in event invitations, event branding, business branding, presentations, training, and development. The brand combines artistic design with strategic visual communication, serving both personal events and corporate clients with a wide range of creative and professional design services.
 
-Source: https://-f3d2f441.zappy5.app
+Source: https://example.com
 
 ---
 
 ## מעצבת גרפית למיתוג עסקי ואירועים — פשוט. עיצוב.
 
-URL: https://-f3d2f441.zappy5.app
+URL: https://example.com
 Description: מחפשים עיצוב גרפי מקצועי למותג שלכם? פשוט. עיצוב. מתמחים במיתוג עסקי, הזמנות לאירועים ומצגות שיווקיות שיבלטו. קבעו פגישת ייעוץ עוד היום והפכו רעיון למציאות ויזואלית!
 
 מעצבת גרפית למיתוג עסקי ואירועים — פשוט. עיצוב.
@@ -655,7 +655,7 @@ Description: מחפשים עיצוב גרפי מקצועי למותג שלכם? 
 
 ## מדיניות פרטיות
 
-URL: https://-f3d2f441.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -927,7 +927,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-f3d2f441.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1208,7 +1208,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-f3d2f441.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1508,7 +1508,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה — פשוט. עיצוב.
 
-URL: https://-f3d2f441.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: פשוט. עיצוב. - תודה — פשוט. עיצוב.
 
 תודה — פשוט. עיצוב.
