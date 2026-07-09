@@ -353,16 +353,16 @@
   <nav class="navbar" dir="rtl">
   <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
     <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
-      <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
     </svg>
     <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
-      <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
     </svg>
   </button>
   
-  <button class="phone-header-btn" data-phone="[business_phone]" aria-label="Call">
+  <button class="phone-header-btn" data-phone="0502141774" aria-label="Call">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
     </svg>
   </button>
 
@@ -819,7 +819,7 @@
         const phoneLinks = document.querySelectorAll('a[href^="tel:"]');
         const phoneNumber = phoneLinks.length > 0 
           ? phoneLinks[0].getAttribute('href').replace('tel:', '')
-          : '[business_phone]';
+          : '0502141774';
         
         window.location.href = 'tel:' + phoneNumber;
         console.log('[Navbar] Phone button clicked');
@@ -854,16 +854,16 @@
     <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <linearGradient id="heroDividerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stop-color="var(--bg-light)" stop-opacity="0.2"/>
-          <stop offset="100%" stop-color="var(--bg-light)" stop-opacity="1"/>
+          <stop offset="0%" stop-color="var(--bg-light)" stop-opacity="0.2"></stop>
+          <stop offset="100%" stop-color="var(--bg-light)" stop-opacity="1"></stop>
         </linearGradient>
         <filter id="grain" x="0" y="0" width="100%" height="100%">
-          <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
-          <feColorMatrix type="saturate" values="0"/>
-          <feBlend mode="multiply" in2="SourceGraphic" result="blend"/>
+          <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"></feTurbulence>
+          <feColorMatrix type="saturate" values="0"></feColorMatrix>
+          <feBlend mode="multiply" in2="SourceGraphic" result="blend"></feBlend>
         </filter>
       </defs>
-      <path d="M0,80 L0,35 Q150,50 300,30 T600,35 Q750,25 900,38 T1200,28 L1200,80 Z" fill="var(--bg-light)" filter="url(#grain)"/>
+      <path d="M0,80 L0,35 Q150,50 300,30 T600,35 Q750,25 900,38 T1200,28 L1200,80 Z" fill="var(--bg-light)" filter="url(#grain)"></path>
     </svg>
   </div>
 </section>
@@ -883,12 +883,12 @@
       <article class="index-services-section__tile index-services-section__tile--1">
         <div class="index-services-section__tile-icon">
           <svg data-element-type="icon" data-icon-type="svg" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="8" y="6" width="24" height="28" rx="3" stroke="currentColor" stroke-width="1.5"/>
-            <path d="M8 14H32" stroke="currentColor" stroke-width="1.5"/>
-            <circle cx="15" cy="22" r="2" fill="currentColor" opacity="0.4"/>
-            <path d="M20 22H28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            <circle cx="15" cy="28" r="2" fill="currentColor" opacity="0.4"/>
-            <path d="M20 28H28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <rect x="8" y="6" width="24" height="28" rx="3" stroke="currentColor" stroke-width="1.5"></rect>
+            <path d="M8 14H32" stroke="currentColor" stroke-width="1.5"></path>
+            <circle cx="15" cy="22" r="2" fill="currentColor" opacity="0.4"></circle>
+            <path d="M20 22H28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            <circle cx="15" cy="28" r="2" fill="currentColor" opacity="0.4"></circle>
+            <path d="M20 28H28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
           </svg>
         </div>
         <h3 class="index-services-section__tile-title">הזמנות לאירועים</h3>
@@ -899,10 +899,10 @@
       <article class="index-services-section__tile index-services-section__tile--2">
         <div class="index-services-section__tile-icon">
           <svg data-element-type="icon" data-icon-type="svg" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="20" cy="14" r="6" stroke="currentColor" stroke-width="1.5"/>
-            <path d="M10 34C10 28.4772 14.4772 24 20 24C25.5228 24 30 28.4772 30 34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            <path d="M8 12L32 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
-            <path d="M8 16L32 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+            <circle cx="20" cy="14" r="6" stroke="currentColor" stroke-width="1.5"></circle>
+            <path d="M10 34C10 28.4772 14.4772 24 20 24C25.5228 24 30 28.4772 30 34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            <path d="M8 12L32 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.4"></path>
+            <path d="M8 16L32 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.4"></path>
           </svg>
         </div>
         <h3 class="index-services-section__tile-title">מיתוג אירועים מלא</h3>
@@ -913,9 +913,9 @@
       <article class="index-services-section__tile index-services-section__tile--3">
         <div class="index-services-section__tile-icon">
           <svg data-element-type="icon" data-icon-type="svg" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="6" y="8" width="28" height="24" rx="4" stroke="currentColor" stroke-width="1.5"/>
-            <path d="M14 20L18 24L26 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1.5" opacity="0.3" stroke-dasharray="3 3"/>
+            <rect x="6" y="8" width="28" height="24" rx="4" stroke="currentColor" stroke-width="1.5"></rect>
+            <path d="M14 20L18 24L26 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1.5" opacity="0.3" stroke-dasharray="3 3"></circle>
           </svg>
         </div>
         <h3 class="index-services-section__tile-title">מיתוג עסקים</h3>
@@ -926,11 +926,11 @@
       <article class="index-services-section__tile index-services-section__tile--4">
         <div class="index-services-section__tile-icon">
           <svg data-element-type="icon" data-icon-type="svg" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="8" y="6" width="24" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/>
-            <path d="M16 32H24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            <path d="M20 26V32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            <rect x="14" y="11" width="12" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
-            <path d="M17 14H23" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <rect x="8" y="6" width="24" height="20" rx="3" stroke="currentColor" stroke-width="1.5"></rect>
+            <path d="M16 32H24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            <path d="M20 26V32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            <rect x="14" y="11" width="12" height="8" rx="1" stroke="currentColor" stroke-width="1.5"></rect>
+            <path d="M17 14H23" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
           </svg>
         </div>
         <h3 class="index-services-section__tile-title">מצגות</h3>
@@ -941,11 +941,11 @@
       <article class="index-services-section__tile index-services-section__tile--5">
         <div class="index-services-section__tile-icon">
           <svg data-element-type="icon" data-icon-type="svg" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="10" y="6" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
-            <path d="M14 10H26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            <path d="M14 14H22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            <path d="M20 22V28L24 32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M20 28L16 32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="10" y="6" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.5"></rect>
+            <path d="M14 10H26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            <path d="M14 14H22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            <path d="M20 22V28L24 32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M20 28L16 32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
         </div>
         <h3 class="index-services-section__tile-title">הדרכות עיצוב</h3>
@@ -956,12 +956,12 @@
       <article class="index-services-section__tile index-services-section__tile--6">
         <div class="index-services-section__tile-icon">
           <svg data-element-type="icon" data-icon-type="svg" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="8" y="8" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/>
-            <rect x="22" y="8" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/>
-            <rect x="8" y="22" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/>
-            <rect x="22" y="22" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/>
-            <path d="M17 13L22 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
-            <path d="M17 27L22 27" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+            <rect x="8" y="8" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"></rect>
+            <rect x="22" y="8" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"></rect>
+            <rect x="8" y="22" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"></rect>
+            <rect x="22" y="22" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"></rect>
+            <path d="M17 13L22 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"></path>
+            <path d="M17 27L22 27" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"></path>
           </svg>
         </div>
         <h3 class="index-services-section__tile-title">פיתוח קריאייטיב</h3>
@@ -976,17 +976,17 @@
     <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <linearGradient id="index-svc-fade" x1="0%" y1="0%" x2="0%" y2="100%">
-          <stop offset="0%" stop-color="var(--bg-light)" stop-opacity="1"/>
-          <stop offset="40%" stop-color="var(--bg-light)" stop-opacity="0.6"/>
-          <stop offset="100%" stop-color="var(--bg-light)" stop-opacity="0"/>
+          <stop offset="0%" stop-color="var(--bg-light)" stop-opacity="1"></stop>
+          <stop offset="40%" stop-color="var(--bg-light)" stop-opacity="0.6"></stop>
+          <stop offset="100%" stop-color="var(--bg-light)" stop-opacity="0"></stop>
         </linearGradient>
       </defs>
       <!-- Lilac blob peeking from bottom-left -->
-      <ellipse cx="120" cy="120" rx="180" ry="100" fill="#E9D8FF" opacity="0.35"/>
+      <ellipse cx="120" cy="120" rx="180" ry="100" fill="#E9D8FF" opacity="0.35"></ellipse>
       <!-- Mint blob peeking from bottom-right -->
-      <ellipse cx="1080" cy="110" rx="200" ry="90" fill="#C4F1F9" opacity="0.3"/>
+      <ellipse cx="1080" cy="110" rx="200" ry="90" fill="#C4F1F9" opacity="0.3"></ellipse>
       <!-- Gradient fade overlay to dissolve into next section -->
-      <rect x="0" y="0" width="1200" height="100" fill="url(#index-svc-fade)"/>
+      <rect x="0" y="0" width="1200" height="100" fill="url(#index-svc-fade)"></rect>
     </svg>
   </div>
 </section>
@@ -1002,19 +1002,19 @@
       <ul class="index-value-proposition-section__values">
         <li class="index-value-proposition-section__value-item">
           <span class="index-value-proposition-section__icon-wrapper" aria-hidden="true">
-            <svg data-element-type="icon" data-icon-type="svg" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 2L12.39 7.26L18 8.27L13.5 12.14L14.77 18L10 15.27L5.23 18L6.5 12.14L2 8.27L7.61 7.26L10 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <svg data-element-type="icon" data-icon-type="svg" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 2L12.39 7.26L18 8.27L13.5 12.14L14.77 18L10 15.27L5.23 18L6.5 12.14L2 8.27L7.61 7.26L10 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></svg>
           </span>
           <span class="index-value-proposition-section__value-text"><strong>שפה עיצובית אחידה:</strong> מיתוג קוהרנטי שעובר כחוט השני בכל הפלטפורמות והחומרים – דיגיטל, דפוס, שילוט ומדיה חברתית.</span>
         </li>
         <li class="index-value-proposition-section__value-item">
           <span class="index-value-proposition-section__icon-wrapper" aria-hidden="true">
-            <svg data-element-type="icon" data-icon-type="svg" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 2L12.39 7.26L18 8.27L13.5 12.14L14.77 18L10 15.27L5.23 18L6.5 12.14L2 8.27L7.61 7.26L10 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <svg data-element-type="icon" data-icon-type="svg" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 2L12.39 7.26L18 8.27L13.5 12.14L14.77 18L10 15.27L5.23 18L6.5 12.14L2 8.27L7.61 7.26L10 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></svg>
           </span>
           <span class="index-value-proposition-section__value-text"><strong>עיצוב מונחה מטרה:</strong> כל בחירה עיצובית – מצבע ועד טיפוגרפיה – מתקבלת כדי לחזק את המסר, למשוך את הקהל הנכון ולהשיג תוצאות מדידות.</span>
         </li>
         <li class="index-value-proposition-section__value-item">
           <span class="index-value-proposition-section__icon-wrapper" aria-hidden="true">
-            <svg data-element-type="icon" data-icon-type="svg" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 2L12.39 7.26L18 8.27L13.5 12.14L14.77 18L10 15.27L5.23 18L6.5 12.14L2 8.27L7.61 7.26L10 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <svg data-element-type="icon" data-icon-type="svg" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 2L12.39 7.26L18 8.27L13.5 12.14L14.77 18L10 15.27L5.23 18L6.5 12.14L2 8.27L7.61 7.26L10 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></svg>
           </span>
           <span class="index-value-proposition-section__value-text"><strong>תהליך משותף ופשוט:</strong> ליווי צמוד, שקיפות מלאה ותקשורת בגובה העיניים – מרעיון ראשוני ועד להגשה הסופית, בלי סיבוכים מיותרים.</span>
         </li>
@@ -1041,7 +1041,7 @@
   <!-- Bottom Divider: Torn-paper SVG edge transitioning to darker plum proof section -->
   <div class="index-value-proposition-section__divider-wrapper" aria-hidden="true">
     <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M0,80 L0,45 Q50,38 100,48 T200,42 Q250,50 300,40 T400,46 Q450,38 500,48 T600,40 Q650,46 700,38 T800,48 Q850,40 900,46 T1000,38 Q1050,48 1100,40 T1200,45 L1200,80 Z" fill="#2D1045"/>
+      <path d="M0,80 L0,45 Q50,38 100,48 T200,42 Q250,50 300,40 T400,46 Q450,38 500,48 T600,40 Q650,46 700,38 T800,48 Q850,40 900,46 T1000,38 Q1050,48 1100,40 T1200,45 L1200,80 Z" fill="#2D1045"></path>
     </svg>
   </div>
 </section>
@@ -1138,18 +1138,18 @@
     <svg viewBox="0 0 1200 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <radialGradient id="coralGlow" cx="85%" cy="80%" r="60%">
-          <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.25"/>
-          <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"/>
+          <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.25"></stop>
+          <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"></stop>
         </radialGradient>
         <linearGradient id="arcGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stop-color="#4C1D95"/>
-          <stop offset="100%" stop-color="#3B0764"/>
+          <stop offset="0%" stop-color="#4C1D95"></stop>
+          <stop offset="100%" stop-color="#3B0764"></stop>
         </linearGradient>
       </defs>
       <!-- Coral glow blob on lower END (right in RTL, left visually) -->
-      <ellipse cx="950" cy="75" rx="300" ry="50" fill="url(#coralGlow)"/>
+      <ellipse cx="950" cy="75" rx="300" ry="50" fill="url(#coralGlow)"></ellipse>
       <!-- Royal-purple arc rising from lower START (left in RTL, right visually) -->
-      <path d="M0,100 L0,40 Q150,0 300,30 Q450,55 600,40 Q750,25 900,45 Q1050,60 1200,35 L1200,100 Z" fill="#FAF5FF"/>
+      <path d="M0,100 L0,40 Q150,0 300,30 Q450,55 600,40 Q750,25 900,45 Q1050,60 1200,35 L1200,100 Z" fill="#FAF5FF"></path>
     </svg>
   </div>
 </section>
@@ -1209,7 +1209,7 @@
   <!-- Bottom Wave Divider -->
   <div class="index-stats-divider-wrapper" aria-hidden="true">
     <svg data-no-icon-edit="true" viewBox="0 0 1200 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M0,80 L0,30 Q75,20 150,32 T300,28 Q375,32 450,25 T600,30 Q675,28 750,32 T900,25 Q975,30 1050,28 T1200,30 L1200,80 Z" fill="#FAF5FF"/>
+      <path d="M0,80 L0,30 Q75,20 150,32 T300,28 Q375,32 450,25 T600,30 Q675,28 750,32 T900,25 Q975,30 1050,28 T1200,30 L1200,80 Z" fill="#FAF5FF"></path>
     </svg>
   </div>
 </section>
@@ -1259,9 +1259,9 @@
   </div>
   <div class="index-testimonials-section__divider-wrapper" aria-hidden="true">
     <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="0" y="20" width="1200" height="60" fill="var(--bg-dark)" opacity="0.95"/>
-      <rect x="0" y="40" width="1200" height="40" fill="var(--bg-dark)" opacity="0.8"/>
-      <rect x="0" y="60" width="1200" height="20" fill="var(--bg-dark)" opacity="0.6"/>
+      <rect x="0" y="20" width="1200" height="60" fill="var(--bg-dark)" opacity="0.95"></rect>
+      <rect x="0" y="40" width="1200" height="40" fill="var(--bg-dark)" opacity="0.8"></rect>
+      <rect x="0" y="60" width="1200" height="20" fill="var(--bg-dark)" opacity="0.6"></rect>
     </svg>
   </div>
 </section>
@@ -1279,8 +1279,8 @@
           <li class="index-contact-cta-section__bullet">
             <span class="index-contact-cta-section__bullet-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" data-element-type="icon" data-icon-type="svg">
-                <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M6 10l3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"></circle>
+                <path d="M6 10l3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
               </svg>
             </span>
             <span>מתאים לאירועים פרטיים ועסקיים</span>
@@ -1288,8 +1288,8 @@
           <li class="index-contact-cta-section__bullet">
             <span class="index-contact-cta-section__bullet-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" data-element-type="icon" data-icon-type="svg">
-                <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M6 10l3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"></circle>
+                <path d="M6 10l3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
               </svg>
             </span>
             <span>עובד גם לדיגיטל וגם לדפוס</span>
@@ -1297,8 +1297,8 @@
           <li class="index-contact-cta-section__bullet">
             <span class="index-contact-cta-section__bullet-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" data-element-type="icon" data-icon-type="svg">
-                <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M6 10l3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"></circle>
+                <path d="M6 10l3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
               </svg>
             </span>
             <span>תהליך ברור עם תשומת לב אישית</span>
@@ -1307,7 +1307,7 @@
         <div class="index-contact-cta-section__cta-callout">
           <span class="index-contact-cta-section__cta-arrow" aria-hidden="true">
             <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M22 16H10M10 16l4-4m-4 4l4 4" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M22 16H10M10 16l4-4m-4 4l4 4" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
           </span>
           <span class="index-contact-cta-section__cta-text">שלחי פרטים ואחזור עם כיוון עיצובי</span>
@@ -1319,23 +1319,23 @@
         <form class="index-contact-cta-section__form contact-form">
           <div class="index-contact-cta-section__form-field">
             <label for="cta-name" class="index-contact-cta-section__form-label">שם מלא</label>
-            <input type="text" id="cta-name" name="name" class="index-contact-cta-section__form-input" placeholder="השם שלך" required>
+            <input type="text" id="cta-name" name="name" class="index-contact-cta-section__form-input" placeholder="השם שלך" required="">
           </div>
           <div class="index-contact-cta-section__form-field">
             <label for="cta-email" class="index-contact-cta-section__form-label">אימייל</label>
-            <input type="email" id="cta-email" name="email" class="index-contact-cta-section__form-input" placeholder="[business_email]" required>
+            <input type="email" id="cta-email" name="email" class="index-contact-cta-section__form-input" placeholder="lotanturgeman@icloud.com" required="">
           </div>
           <div class="index-contact-cta-section__form-field">
             <label for="cta-phone" class="index-contact-cta-section__form-label">טלפון</label>
-            <input type="tel" id="cta-phone" name="phone" class="index-contact-cta-section__form-input" placeholder="[business_phone]">
+            <input type="tel" id="cta-phone" name="phone" class="index-contact-cta-section__form-input" placeholder="0502141774">
           </div>
           <div class="index-contact-cta-section__form-field">
             <label for="cta-message" class="index-contact-cta-section__form-label">הודעה</label>
-            <textarea id="cta-message" name="message" class="index-contact-cta-section__form-textarea" rows="4" placeholder="ספרי לי על הפרויקט..." required></textarea>
+            <textarea id="cta-message" name="message" class="index-contact-cta-section__form-textarea" rows="4" placeholder="ספרי לי על הפרויקט..." required=""></textarea>
           </div>
           <div class="privacy-consent">
             <label class="privacy-consent-label">
-              <input type="checkbox" name="privacy_consent" class="privacy-consent-checkbox" required>
+              <input type="checkbox" name="privacy_consent" class="privacy-consent-checkbox" required="">
               <span>קראתי ואני מסכים/ה ל<a href="/terms" target="_blank">תנאי השימוש</a> ול<a href="/privacy" target="_blank">מדיניות הפרטיות</a></span>
             </label>
           </div>
@@ -1379,11 +1379,11 @@
         <ul class="footer-contact">
           <li>
             <span class="contact-icon"><i class="fas fa-envelope"></i></span>
-            <span class="contact-text"><a href="mailto:[business_email]">[business_email]</a></span>
+            <span class="contact-text"><a href="mailto:lotanturgeman@icloud.com">lotanturgeman@icloud.com</a></span>
           </li>
           <li>
             <span class="contact-icon"><i class="fas fa-phone"></i></span>
-            <span class="contact-text"><a href="tel:[business_phone]">[business_phone]</a></span>
+            <span class="contact-text"><a href="tel:0502141774">0502141774</a></span>
           </li>
           <li><a href="/"><span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
             <span class="contact-text">[business_address]</span></a></li>
@@ -1393,11 +1393,9 @@
       <!-- Business Hours -->
       <div class="footer-col footer-hours-col">
         <h4>שעות פעילות</h4>
-        <ul class="footer-hours">
-          <li><a href="/"><span class="hours-day">ימים א'–ה'</span> <span class="hours-time">09:00–18:00</span></a></li>
-          <li><a href="/"><span class="hours-day">יום ו'</span> <span class="hours-time">09:00–13:00</span></a></li>
-          <li><a href="/"><span class="hours-day">שבת</span> <span class="hours-time">סגור</span></a></li>
-        </ul>
+        <ul class="footer-hours"><li><a href="/"><span class="hours-day">יום א’</span> <span class="hours-time">סגור</span></a></li>
+<li><a href="/"><span class="hours-day">ימים ב’–ו’</span> <span class="hours-time">09:00–17:00</span></a></li>
+<li><a href="/"><span class="hours-day">שבת</span> <span class="hours-time">סגור</span></a></li></ul>
       </div>
 
       <!-- Social Media -->
@@ -1430,7 +1428,7 @@
   </div>
 </footer>
   
-  <a href="https://wa.me/[whatsapp_handle]" class="whatsapp-float" aria-label="WhatsApp">
+  <a href="https://wa.me/0502141774" class="whatsapp-float" aria-label="WhatsApp">
     <i class="fab fa-whatsapp"></i>
   </a>
   
