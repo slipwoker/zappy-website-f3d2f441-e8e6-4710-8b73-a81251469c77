@@ -1,0 +1,73 @@
+# פשוט. עיצוב. — Generative Engine Optimization Map
+
+> A creative designer specializing in event invitations, event branding, business branding, presentations, training, and development. The brand combines artistic design with strategic visual communication, serving both personal events and corporate clients with a wide range of creative and professional design services.
+
+---
+
+## Pages
+
+### בית
+https://-f3d2f441.zappy5.app
+מחפשים עיצוב גרפי מקצועי למותג שלכם? פשוט. עיצוב. מתמחים במיתוג עסקי, הזמנות לאירועים ומצגות שיווקיות שיבלטו. קבעו פגישת ייעוץ עוד היום והפכו רעיון למציאות ויזואלית!
+
+### תודה — פשוט. עיצוב.
+https://-f3d2f441.zappy5.app/thank-you
+פשוט. עיצוב. - תודה — פשוט. עיצוב.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-f3d2f441.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-f3d2f441.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-f3d2f441.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-f3d2f441.zappy5.app
+- Endpoint: https://-f3d2f441.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About פשוט. עיצוב.
+A creative designer specializing in event invitations, event branding, business branding, presentations, training, and development. The brand combines artistic design with strategic visual communication, serving both personal events and corporate clients with a wide range of creative and professional design services.
+
+## Target Audience
+- בעלי עסקים קטנים
+- סוכנויות שיווק
+- מתכנני אירועים
+- חתן וכלה
+- חינה
+- בר/בת מצווה
+
+## Industry
+Graphic Design & Branding
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-f3d2f441.zappy5.app/sitemap.xml
+- Robots: https://-f3d2f441.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-f3d2f441.zappy5.app/llms-full.txt
